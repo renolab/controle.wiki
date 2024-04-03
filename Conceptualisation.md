@@ -111,9 +111,9 @@ Chaque typologie de travaux soumise à une obligation de contrôle fait l'objet 
 ### ➡️ Quelles sont les conditions à remplir pour qu'une opération contrôlée soit satisfaisante ?
 
 Une opération contrôlée est considérée satisfsante si les conditions cumulatives ci-dessous sont respectées:
-    - L'opération a bien été contrôlée;
-    - L'opération a bien été réalisée;
-    - Le contrôle n'a révélé aucune non-conformité OU toutes les non-conformités relevées dans le cadre d'un précédent contrôle ont été résorbées;
+    - L'opération a bien été contrôlée;  
+    - L'opération a bien été réalisée;  
+    - Le contrôle n'a révélé aucune non-conformité OU toutes les non-conformités relevées dans le cadre d'un précédent contrôle ont été résorbées;  
 
 ### ➡️ Quoi faire en cas de contrôle non satisfaisant ?
 
