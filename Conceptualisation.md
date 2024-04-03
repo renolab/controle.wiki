@@ -87,7 +87,7 @@ Organisme accrédité COFRAC selon une norme à définir.
 1. L'organisme soumis à une obligation de contrôle transmet un lot d'opérations à contrôler au Guichet unique
 2. L'organisme soumis à une obligation de contrôle affecte un organisme de contrôle au lot d'opérations à contrôler
 3. Le Guichet unique sélectionne aléatoirement les opérations à contrôler sur site ou par contact en fonction des taux de contrôle obligatoires
-4. L'organisme de contrôle transmet au Guichet unique le rapport de contrôle au format PDF anisi que la liste des non-conformités par opération contrôlée
+4. L'organisme de contrôle transmet au Guichet unique le rapport de contrôle au format PDF ainsi que la liste des non-conformités par opération contrôlée
 
 ### ➡️ Quels sont les types de contrôles ?
 
@@ -110,7 +110,7 @@ Chaque typologie de travaux soumise à une obligation de contrôle fait l'objet 
 
 ### ➡️ Quelles sont les conditions à remplir pour qu'une opération contrôlée soit satisfaisante ?
 
-Une opération contrôlée est considérée satisfsante si les conditions cumulatives ci-dessous sont respectées:
+Une opération contrôlée est considérée satisfaisante si les conditions cumulatives ci-dessous sont respectées:
 
 - L'opération a bien été contrôlée;
 - L'opération a bien été réalisée;
@@ -133,9 +133,9 @@ L'organisme soumis à une obligation de contrôle doit déclarer au Guichet uniq
 Une synthèse des contrôles réalisées est produite tous les mois et communique les informations suivantes:
 
 - Nombre d'opérations contrôlées par typologie de contrôle;
-- Taux de contrôle non satisfaisant par typlogogie de contrôle;
+- Taux de contrôle non satisfaisant par typologie de contrôle;
 - Nature des non-conformités relevées par typologie de contrôle;
-- Taux de résorbtion des non-conformités par typologie de contrôle.
+- Taux de résorption des non-conformités par typologie de contrôle.
 
 En complément, une API dédiée est mise à la disposition des services de l'État.
 
