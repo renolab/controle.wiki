@@ -91,9 +91,9 @@ Organisme accrédité COFRAC selon une norme à définir.
 
 ### ➡️ Quels sont les types de contrôles ?
 
-- Contrôle sur site : contrôle effectué avec le déplacement physique de la personne chargée du contrôle sur le lieu de réalisation de l'opération indiqué par le bénéficiaire de celle-ci.
+**Contrôle sur site** : contrôle effectué avec le déplacement physique de la personne chargée du contrôle sur le lieu de réalisation de l'opération indiqué par le bénéficiaire de celle-ci.
 
-- Contrôle par contact : contrôle effectué par téléphone, par courrier, par messagerie électronique ou au moyen d'un autre outil numérique avec le bénéficiaire de l'opération d'économies d'énergie.
+**Contrôle par contact** : contrôle effectué par téléphone, par courrier, par messagerie électronique ou au moyen d'un autre outil numérique avec le bénéficiaire de l'opération d'économies d'énergie.
 
 La répartition des opérations à contrôler entre contrôle sur site ou par contact est automatiquement effectuée par le Guichet unique sur la base des taux de contrôles ci-dessous :
 
