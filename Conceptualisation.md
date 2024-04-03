@@ -160,7 +160,7 @@ En complément, une API dédiée est mise à la disposition des services de l'É
 ```mermaid
 sequenceDiagram
     Organisme soumis à une obligation de contrôle->>Guichet unique de contrôle: Transmission d'un lot d'opérations à contrôler
-    Guichet unique de contrôle->>Organisme soumis à une obligation de contrôle: Validation des informations transmise
+    Guichet unique de contrôle->>Organisme soumis à une obligation de contrôle: Validation des informations transmises
     Guichet unique de contrôle->>Organisme soumis à une obligation de contrôle: Identification unique du lot d'opérations à contrôler
     Organisme soumis à une obligation de contrôle->>Guichet unique de contrôle: Affectation d'un organisme de contrôle au lot d'opérations à contrôler
     Guichet unique de contrôle->>Organisme soumis à une obligation de contrôle: Validation des qualifications de l'organisme de contrôle
@@ -168,7 +168,7 @@ sequenceDiagram
     Organisme de contrôle->>Guichet unique de contrôle: Acceptation de la mission
     Organisme de contrôle->>Guichet unique de contrôle: Transmission du rapport de contrôle au format PDF
     Organisme de contrôle->>Guichet unique de contrôle: Transmission de la liste des non-conformités
-    Guichet unique de contrôle->>Organisme de contrôle: Validation de la liste des non-conformités
+    Guichet unique de contrôle->>Organisme de contrôle: Validation de la liste des non-conformités transmises
     Guichet unique de contrôle->>Organisme soumis à une obligation de contrôle: Notification de fin de contrôle
     Organisme soumis à une obligation de contrôle->>Guichet unique de contrôle: Transmission des mesures correctives
     Organisme soumis à une obligation de contrôle->>Guichet unique de contrôle: Demande de contrôle complémentaire
