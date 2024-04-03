@@ -1,5 +1,3 @@
-# Conceptualisation
-
 ## Principes clés du Guichet unique de contrôle de la rénovation énergétique
 
 ### ➡️ Publics concernés
