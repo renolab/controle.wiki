@@ -3,7 +3,7 @@ Bienvenu sur le Wiki du projet de Guichet unique de contrôle de la rénovation 
 Le Wiki est composé en quatre parties:
 
 1. Conceptualisation - Définition du projet, règles métiers, cas d'usages, périmètre d'intervention...
-2. Planification - Présentation des interactions entre le projet et les autres services existants ou à venir du service public de rénovation énergétique
+2. Planification - Présentation des prérequis au déploiement du projet ainsi que des interactions avec les autres services de rénovation énergétique
 3. Conception - Conception et développement des outils et services (API, opendata, applications, packages...)
 4. Déploiement - Déploiement du projet en lien avec les sponsors du projet
 
