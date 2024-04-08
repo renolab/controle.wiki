@@ -1,6 +1,6 @@
-Bienvenu sur le Wiki du projet de Guichet unique de contrôle de la rénovation énergétique. Ci ce n'est pas encore fait, commencez par lire la [description du projet](https://github.com/renolab).
+Bienvenu sur le Wiki du projet de Guichet unique de contrôle de la rénovation énergétique. Si ce n'est pas encore fait, commencez par lire la [description du projet](https://github.com/renolab).
 
-Le Wiki est composé en quatre parties:
+Le Wiki est composé de quatre parties:
 
 1. Conceptualisation - Définition du projet, règles métiers, cas d'usages, périmètre d'intervention...
 2. Planification - Présentation des prérequis au déploiement du projet ainsi que des interactions avec les autres services de rénovation énergétique
